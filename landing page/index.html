@@ -1,115 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta charset="UTF-8">
+<title>AIDIA | AI Healthcare</title>
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <title>
-        AIDIA | AI Powered Early Diagnosis
-    </title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet"
-          href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
 
+<div class="bg-blur one"></div>
+<div class="bg-blur two"></div>
+<div class="stars"></div>
 
-<!--==========================
-      GALAXY BACKGROUND
-============================-->
+<header id="home">
 
-<div class="galaxy">
+<nav class="navbar">
 
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
-    <span class="star"></span>
+<a href="#home" class="logo">
+<i class="fa-solid fa-heart-pulse"></i>
+<span>AIDIA</span>
+</a>
 
-</div>
+<ul class="nav-links">
 
+<li><a href="#home">Home</a></li>
 
+<li><a href="#predictions">Predictions</a></li>
 
-<!--==========================
-        NAVBAR
-============================-->
+<li><a href="#about">About</a></li>
 
-<nav>
+<li><a href="#contact">Contact</a></li>
 
-    <div class="logo">
-
-        <i class="fa-solid fa-heart-pulse"></i>
-
-        <span>AIDIA</span>
-
-    </div>
-
-    <ul>
-
-        <li><a href="#">Home</a></li>
-
-        <li><a href="#">Predictions</a></li>
-
-        <li><a href="#">About</a></li>
-
-        <li><a href="#">Contact</a></li>
-
-    </ul>
+</ul>
 
 </nav>
 
+</header>
 
-
-<!--==========================
-        HERO SECTION
-============================-->
-
-<section class="hero">
+<section class="hero" id="home">
 
 <div class="hero-left">
 
 <h4>
-
 AI FOR BETTER HEALTHCARE
-
 </h4>
 
 <h1>
 
 AI-Powered
-<span>
 
-Early Diagnosis
+<br>
 
-</span>
+<span>Early Diagnosis</span>
+
+<br>
 
 for Rural India
 
@@ -117,30 +72,15 @@ for Rural India
 
 <p>
 
-Welcome to <b>AIDIA</b>, an intelligent healthcare platform designed to
-make disease prediction faster, smarter, and more accessible.
+Welcome to <b>AIDIA</b>, an AI-powered healthcare platform designed to make disease prediction faster, smarter, and more accessible.
 
-Using advanced Artificial Intelligence and Machine Learning models,
-AIDIA helps identify the likelihood of
-
-<b>Heart Disease</b>,
-<b>Diabetes</b>,
-and
-<b>Parkinson's Disease</b>
-
-within seconds.
-
-Our mission is to empower rural communities by bringing
-early healthcare screening closer to everyone, regardless
-of location.
+Using advanced Artificial Intelligence and Machine Learning models, AIDIA provides instant preliminary prediction for <b>Heart Disease</b>, <b>Diabetes</b> and <b>Parkinson's Disease</b>, helping users take early action before conditions become severe.
 
 </p>
 
-
-
 <div class="hero-buttons">
 
-<a href="#prediction" class="primary-btn">
+<a href="#predictions" class="primary-btn">
 
 Start Diagnosis
 
@@ -154,585 +94,376 @@ Learn More
 
 </div>
 
-
-
-
 <div class="hero-features">
 
 <div>
 
 <i class="fa-solid fa-brain"></i>
 
-<p>
+<h5>AI Powered</h5>
 
-AI Powered
-
-</p>
+<p>Smart ML Models</p>
 
 </div>
-
 
 <div>
-
-<i class="fa-solid fa-bolt"></i>
-
-<p>
-
-Instant Prediction
-
-</p>
-
-</div>
-
-
-<div>
-
-<i class="fa-solid fa-shield-heart"></i>
-
-<p>
-
-Secure
-
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-
-
-
-<div class="hero-right">
-
-<div class="doctor-circle">
-
-<img src="Images/ai-doctor.png"
-     alt="AI Doctor">
-
-</div>
-
-<div class="floating-card one">
-
-<i class="fa-solid fa-heart-circle-check"></i>
-
-<p>
-
-Heart Analysis
-
-</p>
-
-</div>
-
-
-<div class="floating-card two">
-
-<i class="fa-solid fa-droplet"></i>
-
-<p>
-
-Diabetes AI
-
-</p>
-
-</div>
-
-
-<div class="floating-card three">
-
-<i class="fa-solid fa-brain"></i>
-
-<p>
-
-Parkinson's AI
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-
-
-<!--==========================
-      STATS SECTION
-============================-->
-
-<section class="stats">
-
-<div class="stat-box">
-
-<h2>
-
-3+
-
-</h2>
-
-<p>
-
-Disease Prediction Models
-
-</p>
-
-</div>
-
-
-<div class="stat-box">
-
-<h2>
-
-95%
-
-</h2>
-
-<p>
-
-Prediction Accuracy
-
-</p>
-
-</div>
-
-
-<div class="stat-box">
-
-<h2>
-
-24×7
-
-</h2>
-
-<p>
-
-Accessible Anytime
-
-</p>
-
-</div>
-
-
-<div class="stat-box">
-
-<h2>
-
-AI
-
-</h2>
-
-<p>
-
-Machine Learning Powered
-
-</p>
-
-</div>
-
-</section>
-
-
-
-
-<!--==========================
-     INTRODUCTION
-============================-->
-
-<section class="intro" id="about">
-
-<h2>
-
-Transforming Rural Healthcare
-with Artificial Intelligence
-
-</h2>
-
-<div class="line"></div>
-
-<p>
-
-Millions of people living in rural regions face challenges in obtaining
-timely medical diagnosis due to limited healthcare infrastructure.
-
-AIDIA bridges this gap by combining modern Artificial Intelligence,
-Machine Learning, and predictive analytics to provide preliminary
-health assessments in just a few seconds.
-
-Our intelligent prediction models are trained using healthcare datasets
-to assist users in identifying potential health risks early, encouraging
-timely medical consultation and preventive care.
-
-Early diagnosis saves lives.
-
-Technology makes it possible.
-
-Artificial Intelligence makes it accessible.
-
-</p>
-
-</section>
-
-
-
-<!--==========================
-      NEXT PART STARTS HERE
-============================-->
-
-<section class="prediction-section" id="prediction">
-
-<h2>
-
-Choose Your AI Prediction Service
-
-</h2>
-
-<p>
-
-Select any healthcare prediction model below to begin your intelligent diagnosis.
-
-</p>
-
-<div class="cards">
-    <!--==========================
-      HEART DISEASE CARD
-============================-->
-
-<div class="flip-card">
-
-    <div class="flip-card-inner">
-
-        <div class="flip-card-front">
-
-            <div class="icon">
-
-                <i class="fa-solid fa-heart-circle-check"></i>
-
-            </div>
-
-            <h3>
-
-                Heart Disease
-                Prediction
-
-            </h3>
-
-            <p>
-
-                AI Based Cardiac Risk Analysis
-
-            </p>
-
-        </div>
-
-
-
-        <div class="flip-card-back">
-
-            <h3>
-
-                Heart Disease Prediction
-
-            </h3>
-
-            <p>
-
-                Analyze important medical parameters using Machine
-                Learning to estimate the possibility of heart disease
-                and encourage timely medical consultation.
-
-            </p>
-
-            <a href="#">
-
-                Start Prediction
-                <i class="fa-solid fa-arrow-right"></i>
-
-            </a>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-
-
-
-<!--==========================
-      DIABETES CARD
-============================-->
-
-<div class="flip-card">
-
-    <div class="flip-card-inner">
-
-        <div class="flip-card-front">
-
-            <div class="icon">
-
-                <i class="fa-solid fa-droplet"></i>
-
-            </div>
-
-            <h3>
-
-                Diabetes
-                Prediction
-
-            </h3>
-
-            <p>
-
-                Intelligent Blood Sugar Analysis
-
-            </p>
-
-        </div>
-
-
-
-        <div class="flip-card-back">
-
-            <h3>
-
-                Diabetes Prediction
-
-            </h3>
-
-            <p>
-
-                Predict diabetes risk using Artificial Intelligence
-                models trained on healthcare datasets for faster
-                preliminary diagnosis and preventive care.
-
-            </p>
-
-            <a href="#">
-
-                Start Prediction
-                <i class="fa-solid fa-arrow-right"></i>
-
-            </a>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-
-
-
-<!--==========================
-      PARKINSON'S CARD
-============================-->
-
-<div class="flip-card">
-
-    <div class="flip-card-inner">
-
-        <div class="flip-card-front">
-
-            <div class="icon">
-
-                <i class="fa-solid fa-brain"></i>
-
-            </div>
-
-            <h3>
-
-                Parkinson's
-                Prediction
-
-            </h3>
-
-            <p>
-
-                AI Powered Neurological Assessment
-
-            </p>
-
-        </div>
-
-
-
-        <div class="flip-card-back">
-
-            <h3>
-
-                Parkinson's Disease Prediction
-
-            </h3>
-
-            <p>
-
-                Detect early signs of Parkinson's Disease through
-                intelligent Machine Learning algorithms designed
-                for neurological health assessment.
-
-            </p>
-
-            <a href="#">
-
-                Start Prediction
-                <i class="fa-solid fa-arrow-right"></i>
-
-            </a>
-
-        </div>
-
-    </div>
-
-</div>
-
-</div>
-
-</section>
-
-
-
-
-
-<!--==========================
-      WHY CHOOSE AIDIA
-============================-->
-
-<section class="why-aidia">
-
-<h2>
-
-Why Choose AIDIA?
-
-</h2>
-
-<div class="line"></div>
-
-<div class="why-grid">
-
-<div class="why-box">
-
-<i class="fa-solid fa-brain"></i>
-
-<h3>
-
-Artificial Intelligence
-
-</h3>
-
-<p>
-
-State-of-the-art Machine Learning models deliver
-intelligent disease prediction with remarkable speed
-and efficiency.
-
-</p>
-
-</div>
-
-
-
-<div class="why-box">
 
 <i class="fa-solid fa-heart-pulse"></i>
 
-<h3>
+<h5>95% Accuracy</h5>
 
-Early Detection
-
-</h3>
-
-<p>
-
-Early diagnosis allows users to seek timely medical
-attention before health conditions become severe.
-
-</p>
+<p>Reliable Prediction</p>
 
 </div>
 
-
-
-<div class="why-box">
-
-<i class="fa-solid fa-bolt"></i>
-
-<h3>
-
-Instant Results
-
-</h3>
-
-<p>
-
-Receive AI-generated health predictions within
-seconds through an easy-to-use interface.
-
-</p>
-
-</div>
-
-
-
-<div class="why-box">
+<div>
 
 <i class="fa-solid fa-shield-heart"></i>
 
-<h3>
+<h5>Secure</h5>
 
-Secure Platform
+<p>Private & Safe</p>
 
-</h3>
+</div>
+
+</div>
+
+</div>
+<div class="hero-right">
+
+<div class="doctor-wrapper">
+
+<div class="doctor-glow"></div>
+
+<img src="Images/ai-doctor.png" alt="AI Doctor" class="doctor-img">
+
+<div class="floating-card card1">
+
+<i class="fa-solid fa-heart-pulse"></i>
+
+<div>
+
+<h3>Heart Analysis</h3>
+
+<p>AI Risk Prediction</p>
+
+</div>
+
+</div>
+
+<div class="floating-card card2">
+
+<i class="fa-solid fa-droplet"></i>
+
+<div>
+
+<h3>Diabetes AI</h3>
+
+<p>Early Detection</p>
+
+</div>
+
+</div>
+
+<div class="floating-card card3">
+
+<i class="fa-solid fa-brain"></i>
+
+<div>
+
+<h3>Parkinson's AI</h3>
+
+<p>Neurological Screening</p>
+
+</div>
+
+</div>
+
+<div class="orbit orbit1"></div>
+<div class="orbit orbit2"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==========================
+        QUICK STATS
+===========================-->
+
+<section class="stats-section">
+
+<div class="stat-box">
+
+<h2>3+</h2>
+
+<p>Disease Prediction Models</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2>95%</h2>
+
+<p>Prediction Accuracy</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2>24×7</h2>
+
+<p>Accessible Anytime</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2>AI</h2>
+
+<p>Machine Learning Powered</p>
+
+</div>
+
+</section>
+<!--==========================
+      PREDICTION SECTION
+===========================-->
+
+<section class="prediction-section" id="predictions">
+
+<div class="section-title">
+
+<h5>AI HEALTHCARE SERVICES</h5>
+
+<h2>Choose Your Disease Prediction Model</h2>
+
+<p>
+Select the AI model below and get an instant preliminary health assessment using Machine Learning.
+</p>
+
+</div>
+
+<div class="prediction-grid">
+
+<!-- HEART -->
+
+<div class="prediction-card">
+
+<div class="prediction-icon">
+
+<i class="fa-solid fa-heart-pulse"></i>
+
+</div>
+
+<h3>Heart Disease Prediction</h3>
 
 <p>
 
-Designed with user privacy in mind to ensure
-safe and confidential processing of healthcare
-information.
+Analyze cardiovascular health using AI-powered predictive models trained on clinical datasets for early risk detection.
+
+</p>
+
+<ul>
+
+<li><i class="fa-solid fa-check"></i> Instant AI Analysis</li>
+
+<li><i class="fa-solid fa-check"></i> Early Risk Detection</li>
+
+<li><i class="fa-solid fa-check"></i> Accurate Prediction</li>
+
+</ul>
+
+<a href="https://YOUR-HEART-STREAMLIT-LINK.streamlit.app" target="_blank" class="prediction-btn">
+
+Start Prediction
+
+</a>
+
+</div>
+
+<!-- DIABETES -->
+
+<div class="prediction-card">
+
+<div class="prediction-icon">
+
+<i class="fa-solid fa-droplet"></i>
+
+</div>
+
+<h3>Diabetes Prediction</h3>
+
+<p>
+
+Predict diabetes risk using Machine Learning algorithms based on medical parameters within seconds.
+
+</p>
+
+<ul>
+
+<li><i class="fa-solid fa-check"></i> AI Risk Assessment</li>
+
+<li><i class="fa-solid fa-check"></i> Fast Results</li>
+
+<li><i class="fa-solid fa-check"></i> Preventive Screening</li>
+
+</ul>
+
+<a href="https://YOUR-DIABETES-STREAMLIT-LINK.streamlit.app" target="_blank" class="prediction-btn">
+
+Start Prediction
+
+</a>
+
+</div>
+
+<!-- PARKINSON -->
+
+<div class="prediction-card">
+
+<div class="prediction-icon">
+
+<i class="fa-solid fa-brain"></i>
+
+</div>
+
+<h3>Parkinson's Prediction</h3>
+
+<p>
+
+Advanced AI model for neurological disorder screening and early Parkinson's disease prediction.
+
+</p>
+
+<ul>
+
+<li><i class="fa-solid fa-check"></i> AI Assisted Diagnosis</li>
+
+<li><i class="fa-solid fa-check"></i> Intelligent Screening</li>
+
+<li><i class="fa-solid fa-check"></i> Early Detection</li>
+
+</ul>
+
+<a href="https://YOUR-PARKINSON-STREAMLIT-LINK.streamlit.app" target="_blank" class="prediction-btn">
+
+Start Prediction
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!--==========================
+          ABOUT SECTION
+===========================-->
+
+<section class="about-section" id="about">
+
+<div class="about-left">
+
+<h5>ABOUT AIDIA</h5>
+
+<h2>
+
+Transforming Rural Healthcare with Artificial Intelligence
+
+</h2>
+
+<p>
+
+Millions of people living in rural regions face challenges in obtaining timely healthcare due to limited medical infrastructure.
+
+<b>AIDIA</b> bridges this gap by combining Artificial Intelligence, Machine Learning and predictive analytics to deliver fast, reliable and accessible disease prediction.
+
+Our intelligent models help users identify potential health risks early and encourage timely medical consultation before conditions become severe.
+
+</p>
+
+<div class="about-points">
+
+<div>
+
+<i class="fa-solid fa-circle-check"></i>
+
+AI Powered Predictions
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-circle-check"></i>
+
+Fast & Accurate Results
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-circle-check"></i>
+
+Accessible for Rural Communities
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-circle-check"></i>
+
+Secure & Privacy Focused
+
+</div>
+
+</div>
+
+</div>
+
+<div class="about-right">
+
+<div class="about-card">
+
+<i class="fa-solid fa-microchip"></i>
+
+<h3>Artificial Intelligence</h3>
+
+<p>
+
+Modern AI models trained to assist in early healthcare screening.
 
 </p>
 
 </div>
 
+<div class="about-card">
 
+<i class="fa-solid fa-chart-line"></i>
 
-<div class="why-box">
-
-<i class="fa-solid fa-globe"></i>
-
-<h3>
-
-Accessible Anywhere
-
-</h3>
+<h3>Machine Learning</h3>
 
 <p>
 
-A web-based healthcare assistant that can be
-used from urban hospitals to rural villages.
+Predictive algorithms capable of identifying disease risks efficiently.
 
 </p>
 
 </div>
 
-
-
-<div class="why-box">
+<div class="about-card">
 
 <i class="fa-solid fa-user-doctor"></i>
 
-<h3>
-
-Healthcare Assistance
-
-</h3>
+<h3>Early Diagnosis</h3>
 
 <p>
 
-Supports healthcare awareness by encouraging
-preventive care and professional medical consultation.
+Helping users seek medical attention before symptoms become critical.
 
 </p>
 
@@ -741,109 +472,43 @@ preventive care and professional medical consultation.
 </div>
 
 </section>
-
-
-
-
-
 <!--==========================
-      QUOTE SECTION
-============================-->
+      WHY CHOOSE AIDIA
+===========================-->
 
-<section class="quote-section">
+<section class="why-section">
 
-<h2>
+<div class="section-title">
+<h5>WHY AIDIA?</h5>
+<h2>Why Choose Our AI Healthcare Platform?</h2>
+<p>Designed to make healthcare intelligent, accessible and reliable for everyone.</p>
+</div>
 
-"Predict Early. Act Faster. Save Lives."
+<div class="why-grid">
 
-</h2>
+<div class="why-card">
+<i class="fa-solid fa-brain"></i>
+<h3>Artificial Intelligence</h3>
+<p>Advanced AI models provide intelligent disease prediction with high reliability.</p>
+</div>
 
-<p>
+<div class="why-card">
+<i class="fa-solid fa-bolt"></i>
+<h3>Instant Results</h3>
+<p>Receive health predictions within seconds without waiting for lengthy processes.</p>
+</div>
 
-Artificial Intelligence cannot replace doctors,
-but it can empower people with early insights that
-lead to faster medical decisions and healthier lives.
+<div class="why-card">
+<i class="fa-solid fa-shield-heart"></i>
+<h3>Secure Platform</h3>
+<p>Your healthcare information remains protected with privacy-focused architecture.</p>
+</div>
 
-</p>
-
-</section>
-
-
-
-
-<!--==========================
-      NEXT PART STARTS HERE
-============================-->
-
-<section class="developer-section">
-
-<h2>
-
-Meet The Developer
-
-</h2>
-
-<div class="line"></div>
-<div class="developer-container">
-
-    <div class="developer-image">
-
-        <div class="developer-circle">
-
-            <i class="fa-solid fa-user"></i>
-
-        </div>
-
-    </div>
-
-
-
-    <div class="developer-content">
-
-        <h3>
-
-            Aditi Negi
-
-        </h3>
-
-        <h4>
-
-            AI / Machine Learning Developer
-
-        </h4>
-
-        <p>
-
-            Passionate about building intelligent AI-powered applications
-            that solve real-world healthcare problems. AIDIA was developed
-            with the vision of making early disease prediction accessible,
-            affordable, and user-friendly, especially for rural communities.
-
-            This platform combines Machine Learning with modern web
-            technologies to deliver quick, reliable, and intelligent
-            healthcare assistance.
-
-        </p>
-
-
-
-        <div class="developer-skills">
-
-            <span>Python</span>
-
-            <span>Machine Learning</span>
-
-            <span>Artificial Intelligence</span>
-
-            <span>Streamlit</span>
-
-            <span>Scikit-Learn</span>
-
-            <span>Healthcare AI</span>
-
-        </div>
-
-    </div>
+<div class="why-card">
+<i class="fa-solid fa-globe"></i>
+<h3>Accessible Anywhere</h3>
+<p>Helping rural communities receive preliminary health screening from anywhere.</p>
+</div>
 
 </div>
 
@@ -851,142 +516,95 @@ Meet The Developer
 
 
 
-
-
 <!--==========================
-        CONTACT SECTION
-============================-->
+      CONTACT
+===========================-->
 
 <section class="contact-section" id="contact">
 
-<h2>
+<div class="section-title">
 
-Get In Touch
+<h5>GET IN TOUCH</h5>
 
-</h2>
-
-<div class="line"></div>
+<h2>Let's Build Smarter Healthcare Together</h2>
 
 <p>
-
-Have questions, suggestions, or collaboration opportunities?
-
-Feel free to connect with me.
-
+Have questions or feedback? Feel free to connect.
 </p>
 
+</div>
 
+<div class="contact-container">
 
-<div class="contact-cards">
-
-
-
-<a href="mailto:aditi.negiii99@gmail.com"
-class="contact-card">
-
-<div class="contact-icon">
+<div class="contact-card">
 
 <i class="fa-solid fa-envelope"></i>
 
-</div>
+<h3>Email</h3>
 
-<h3>
+<p>Click below to send an email.</p>
 
-Email
-
-</h3>
-
-<p>
-
+<a href="mailto:aditi.negiii99@gmail.com">
 aditi.negiii99@gmail.com
-
-</p>
-
 </a>
-
-
-
-
-
-<a href="https://www.linkedin.com/in/aditi-negi/"
-
-target="_blank"
-
-class="contact-card">
-
-<div class="contact-icon">
-
-<i class="fa-brands fa-linkedin-in"></i>
 
 </div>
 
-<h3>
 
-LinkedIn
 
-</h3>
+<div class="contact-card">
 
-<p>
+<i class="fa-brands fa-linkedin"></i>
 
-Connect Professionally
+<h3>LinkedIn</h3>
 
-</p>
+<p>Let's connect professionally.</p>
+
+<a href="https://www.linkedin.com/in/aditi-negi/" target="_blank">
+
+Visit Profile
 
 </a>
 
+</div>
 
 
 
-
-<a href="https://github.com/Aditinegi99"
-
-target="_blank"
-
-class="contact-card">
-
-<div class="contact-icon">
+<div class="contact-card">
 
 <i class="fa-brands fa-github"></i>
 
-</div>
+<h3>GitHub</h3>
 
-<h3>
+<p>Explore all AI projects.</p>
 
-GitHub
+<a href="https://github.com/Aditinegi99" target="_blank">
 
-</h3>
-
-<p>
-
-View My Projects
-
-</p>
+View Repository
 
 </a>
 
-
+</div>
 
 </div>
 
 </section>
-
-
 
 
 
 <!--==========================
         FOOTER
-============================-->
+===========================-->
 
 <footer>
 
-<div class="footer-content">
+<div class="footer-logo">
 
-<h2>
+<i class="fa-solid fa-heart-pulse"></i>
 
 AIDIA
 
-</h2>
+</div>
 
 <p>
 
@@ -994,52 +612,17 @@ AI-Powered Early Diagnosis for Rural India
 
 </p>
 
-<div class="footer-line"></div>
-
-<p class="footer-quote">
-
-"Empowering healthcare through Artificial Intelligence,
-one prediction at a time."
-
-</p>
-
-</div>
-
-
-
-
-
 <div class="footer-links">
 
-<a href="#">
+<a href="#home">Home</a>
 
-Home
+<a href="#predictions">Predictions</a>
 
-</a>
+<a href="#about">About</a>
 
-<a href="#prediction">
-
-Prediction
-
-</a>
-
-<a href="#about">
-
-About
-
-</a>
-
-<a href="#contact">
-
-Contact
-
-</a>
+<a href="#contact">Contact</a>
 
 </div>
-
-
-
-
 
 <div class="footer-social">
 
@@ -1049,17 +632,13 @@ Contact
 
 </a>
 
-<a href="https://www.linkedin.com/in/aditi-negi/"
-
-target="_blank">
+<a href="https://www.linkedin.com/in/aditi-negi/" target="_blank">
 
 <i class="fa-brands fa-linkedin"></i>
 
 </a>
 
-<a href="https://github.com/Aditinegi99"
-
-target="_blank">
+<a href="https://github.com/Aditinegi99" target="_blank">
 
 <i class="fa-brands fa-github"></i>
 
@@ -1067,31 +646,55 @@ target="_blank">
 
 </div>
 
+<p class="copyright">
 
-
-
-
-<div class="copyright">
-
-<p>
-
-© 2026 AIDIA | Designed & Developed by
-
-<b>
-
-Aditi with love
-
-</b>
+© 2026 AIDIA • Designed & Developed by <strong>Aditi Negi</strong>
 
 </p>
-
-</div>
 
 </footer>
 
 
 
+<button id="topBtn">
 
+<i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+
+<script>
+
+const topBtn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.documentElement.scrollTop>400){
+
+topBtn.style.display="flex";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+};
+
+topBtn.onclick=function(){
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+};
+
+</script>
 
 </body>
 
