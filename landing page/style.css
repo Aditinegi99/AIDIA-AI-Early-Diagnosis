@@ -708,22 +708,40 @@ color:#18d8ff;
 font-size:15px;
 }
 
-.prediction-btn{
-display:inline-block;
-padding:16px 32px;
-border-radius:50px;
-background:#18d8ff;
-text-decoration:none;
-color:#04131d;
+.predict-btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:100%;
+padding:16px 0;
+margin-top:30px;
+background:linear-gradient(135deg,#00d4ff,#00a8ff);
+color:#fff !important;
+font-size:18px;
 font-weight:700;
-transition:.35s;
+text-decoration:none;
+border-radius:50px;
+transition:.35s ease;
+box-shadow:0 10px 30px rgba(0,212,255,.35);
+cursor:pointer;
+border:none;
 }
 
-.prediction-btn:hover{
-transform:translateY(-5px);
-box-shadow:0 0 25px cyan,0 0 45px cyan;
+.predict-btn:hover{
+transform:translateY(-4px);
+background:linear-gradient(135deg,#19e5ff,#00c3ff);
+box-shadow:0 15px 35px rgba(0,212,255,.55);
+color:#fff !important;
 }
 
+.predict-btn:visited{
+color:#fff;
+text-decoration:none;
+}
+
+.predict-btn:active{
+transform:scale(.98);
+}
 /*========================
 ABOUT
 ========================*/
